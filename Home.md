@@ -20,6 +20,8 @@ Then follow the instruction in https://wiki.onion.io/get-started.
 
 **Step 6** : To use the device, go to http://omega-ABCD.local/ (where ABCD are the sae characters from the network name above) to access at the menu. You also can use the onion terminal now. 
 
+![](https://photos.google.com/share/AF1QipOs0dLs0mX6LslHVr9Lbl07AM6Rve7U3mQ-BXjn_8ilJ1-ubGLWmRenkWrLaixXug/photo/AF1QipNyu2AauOno3aQ3oCa1756769cx6az35i5h49ts?key=dFhlb0lGUGJ6QWd0R3VQOEtMT1JjY3BJeTIzUDBB)
+
 
 
 
